@@ -1,4 +1,5 @@
 # Centrifugal Pump Fault Detection and Diagnosis Using Machine Learning
+**Live app:** https://pump-fault-diagnosis.streamlit.app/
 
 I used vibration signals from a laboratory centrifugal pump to identify the condition of its impeller and bearing. It diagnoses the current condition. It does not predict when a pump will fail.
 
